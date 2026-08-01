@@ -1118,7 +1118,7 @@ const v3Questions: Omit<Question, "description" | "tracks" | "llmPathOrder" | "l
     hasNotebook: true,
   },
 
-  // gpu-systems (30)
+  // gpu-systems (30-31)
   {
     id: "v3-30",
     set: "v3",
@@ -1129,6 +1129,18 @@ const v3Questions: Omit<Question, "description" | "tracks" | "llmPathOrder" | "l
     companies: ["Anthropic", "Google", "Meta", "xAI"],
     questionPath: "v3/gpu-systems/ring-attention/ring-attention.ipynb",
     solutionPath: "v3/gpu-systems/ring-attention/ring-attention_SOLN.ipynb",
+    hasNotebook: true,
+  },
+  {
+    id: "v3-31",
+    set: "v3",
+    number: 31,
+    title: "Implement 6D Parallelism: 5D Mesh + FSDP",
+    difficulty: "expert",
+    category: "gpu-systems",
+    companies: ["Meta", "Google", "NVIDIA", "Anthropic", "xAI"],
+    questionPath: "v3/gpu-systems/6d-parallelism/6d-parallelism.ipynb",
+    solutionPath: "v3/gpu-systems/6d-parallelism/6d-parallelism_SOLN.ipynb",
     hasNotebook: true,
   },
 ];
@@ -1233,6 +1245,7 @@ const DESCRIPTIONS: Record<string, string> = {
   "v3-28": "Combine KV caching, continuous batching, and memory management into a production-grade inference server.",
   "v3-29": "Train a smaller student model to match a larger teacher's soft predictions using temperature-scaled KL divergence loss.",
   "v3-30": "Distribute attention computation across GPUs in a ring topology, enabling context lengths that exceed single-GPU memory.",
+  "v3-31": "Compose TP, EP, CP, FSDP, DP, and PP on a six-dimensional mesh, tracing GPipe activations and sharded gradient communication.",
 };
 
 // ---------------------------------------------------------------------------

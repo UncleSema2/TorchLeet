@@ -2,7 +2,7 @@
 
 <img src="torchleet-header.png" alt="TorchLeet" width="700">
 
-**75 PyTorch problems from real ML/AI interviews at Google, Meta, Anthropic, and more.**
+**76 PyTorch problems from real ML/AI interviews at Google, Meta, Anthropic, and more.**
 
 [![GitHub stars](https://img.shields.io/github/stars/Exorust/TorchLeet?style=social)](https://github.com/Exorust/TorchLeet)
 [![Website](https://img.shields.io/badge/website-torch--leet.vercel.app-8b5cf6)](https://torch-leet.vercel.app)
@@ -66,13 +66,13 @@ Add this to your MCP config:
 
 ---
 
-75 problems across three tracks:
+76 problems across three tracks:
 
 | Track | Focus | Questions |
 |-------|-------|-----------|
 | **Basics** | Core PyTorch, classical ML, fundamentals | 24 |
 | **LLM Learning Path** | Build an LLM from scratch in order | 23 |
-| **Advanced** | Systems, kernels, modern architectures, alignment | 48 |
+| **Advanced** | Systems, kernels, modern architectures, alignment | 49 |
 
 Questions overlap between tracks. Company-tagged questions tell you exactly what Google, Anthropic, Meta, and others ask.
 
@@ -221,6 +221,7 @@ Company-tagged questions from real ML/AI interviews. Sorted by topic.
 | Fused Softmax Kernel in Triton | Expert | NVIDIA, Meta, Google, xAI, Tesla | [Q](v3/gpu-systems/triton-fused-softmax/triton-fused-softmax.ipynb) / [S](v3/gpu-systems/triton-fused-softmax/triton-fused-softmax_SOLN.ipynb) |
 | FlashAttention-2 in Triton | Expert | NVIDIA, Meta, Together AI, xAI | [Q](v3/gpu-systems/flash-attention-triton/flash-attention-triton.ipynb) / [S](v3/gpu-systems/flash-attention-triton/flash-attention-triton_SOLN.ipynb) |
 | FSDP (Fully Sharded Data Parallel) | Expert | Meta, Google, NVIDIA, Anthropic, xAI | [Q](v3/gpu-systems/fsdp/fsdp.ipynb) / [S](v3/gpu-systems/fsdp/fsdp_SOLN.ipynb) |
+| 6D Parallelism (5D Mesh + FSDP) | Expert | Meta, Google, NVIDIA, Anthropic, xAI | [Q](v3/gpu-systems/6d-parallelism/6d-parallelism.ipynb) / [S](v3/gpu-systems/6d-parallelism/6d-parallelism_SOLN.ipynb) |
 | Ring Attention for Long Contexts | Expert | Anthropic, Google, Meta, xAI | [Q](v3/gpu-systems/ring-attention/ring-attention.ipynb) / [S](v3/gpu-systems/ring-attention/ring-attention_SOLN.ipynb) |
 
 ### Hard Foundations
