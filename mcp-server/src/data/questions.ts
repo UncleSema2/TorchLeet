@@ -1143,6 +1143,18 @@ const v3Questions: Omit<Question, "description" | "tracks" | "llmPathOrder" | "l
     solutionPath: "v3/gpu-systems/6d-parallelism/6d-parallelism_SOLN.ipynb",
     hasNotebook: true,
   },
+  {
+    id: "v3-32",
+    set: "v3",
+    number: 32,
+    title: "Implement Gated DeltaNet (Gated Delta Networks)",
+    difficulty: "hard",
+    category: "modern-architectures",
+    companies: ["NVIDIA", "DeepMind", "Google", "Anthropic"],
+    questionPath: "v3/modern-architectures/gated-deltanet/gated-deltanet.ipynb",
+    solutionPath: "v3/modern-architectures/gated-deltanet/gated-deltanet_SOLN.ipynb",
+    hasNotebook: true,
+  },
 ];
 
 // ---------------------------------------------------------------------------
@@ -1246,6 +1258,7 @@ const DESCRIPTIONS: Record<string, string> = {
   "v3-29": "Train a smaller student model to match a larger teacher's soft predictions using temperature-scaled KL divergence loss.",
   "v3-30": "Distribute attention computation across GPUs in a ring topology, enabling context lengths that exceed single-GPU memory.",
   "v3-31": "Compose TP, EP, CP, FSDP, DP, and PP on a six-dimensional mesh, tracing GPipe activations and sharded gradient communication.",
+  "v3-32": "Build the whole linear-attention family — linear attention, DeltaNet, gated linear attention, and Gated DeltaNet — and see why fusing the delta rule (precise overwrites) with gating (adaptive forgetting) beats Mamba2 and DeltaNet on associative recall.",
 };
 
 // ---------------------------------------------------------------------------

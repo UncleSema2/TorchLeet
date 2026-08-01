@@ -20,7 +20,7 @@ I struggled to grind for ML/AI interviews so I went back to the basics and creat
 
 ## AI Tutor (NEW)
 
-Turn any AI assistant into your PyTorch interview coach. The TorchLeet MCP server gives your AI access to all 90 problems, progressive hints, company prep plans, and learning paths, while enforcing a no-spoilers teaching style.
+Turn any AI assistant into your PyTorch interview coach. The TorchLeet MCP server gives your AI access to all 92 problems, progressive hints, company prep plans, and learning paths, while enforcing a no-spoilers teaching style.
 
 ```bash
 # Clone the repo first
@@ -72,7 +72,7 @@ Add this to your MCP config:
 |-------|-------|-----------|
 | **Basics** | Core PyTorch, classical ML, fundamentals | 24 |
 | **LLM Learning Path** | Build an LLM from scratch in order | 23 |
-| **Advanced** | Systems, kernels, modern architectures, alignment | 49 |
+| **Advanced** | Systems, kernels, modern architectures, alignment | 50 |
 
 Questions overlap between tracks. Company-tagged questions tell you exactly what Google, Anthropic, Meta, and others ask.
 
@@ -193,6 +193,7 @@ Company-tagged questions from real ML/AI interviews. Sorted by topic.
 | DDPM (Denoising Diffusion) | Hard | Midjourney, Runway, Stability AI, Adobe, Google | [Q](v3/modern-architectures/ddpm/ddpm.ipynb) / [S](v3/modern-architectures/ddpm/ddpm_SOLN.ipynb) |
 | DDIM Sampling + Classifier-Free Guidance | Hard | Midjourney, Runway, Stability AI, Adobe | [Q](v3/modern-architectures/ddim-cfg/ddim-cfg.ipynb) / [S](v3/modern-architectures/ddim-cfg/ddim-cfg_SOLN.ipynb) |
 | Selective State Space Model (Mamba) | Hard | DeepMind, Google, Anthropic | [Q](v3/modern-architectures/mamba/mamba.ipynb) / [S](v3/modern-architectures/mamba/mamba_SOLN.ipynb) |
+| Gated DeltaNet (Gated Delta Networks) | Hard | NVIDIA, DeepMind, Google, Anthropic | [Q](v3/modern-architectures/gated-deltanet/gated-deltanet.ipynb) / [S](v3/modern-architectures/gated-deltanet/gated-deltanet_SOLN.ipynb) |
 | Vision Transformer + MAE Pretraining | Hard | Meta, Google, Apple, Tesla, Waymo | [Q](v3/modern-architectures/vit-mae/vit-mae.ipynb) / [S](v3/modern-architectures/vit-mae/vit-mae_SOLN.ipynb) |
 
 ### Alignment & Training

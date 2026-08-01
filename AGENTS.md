@@ -1,6 +1,6 @@
 # TorchLeet
 
-This is a collection of 90 PyTorch interview problems organized as Jupyter notebooks across three sets:
+This is a collection of 92 PyTorch interview problems organized as Jupyter notebooks across three sets:
 
 - `torch/` — Basics: core PyTorch and classical ML (easy to hard)
 - `v3/` — Advanced: GPU systems, LLM inference, modern architectures, alignment training
